@@ -1,0 +1,23 @@
+
+# Variáveis de ambiente (Segurança!)
+.env
+
+# Arquivos de dados e relatórios
+*.csv
+historico_comparativo.csv
+relatorio_insightbot.csv
+
+# Imagens de erro e debug
+*.png
+debug_insightbot.png
+erro_busca.png
+erro_refinamento.png
+
+# Pastas do Python e Ambiente Virtual
+venv/
+__pycache__/
+*.pyc
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
