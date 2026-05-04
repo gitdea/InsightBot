@@ -12,12 +12,18 @@ O **InsightBot** é um agente inteligente de busca e análise de preços que aut
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
-* **Linguagem:** Python 3.10+
-* **IA Generativa:** Integração com APIs de Inteligência Artificial.
-* **Web Scraping:** BeautifulSoup / Requests.
-* **Data:** Pandas para manipulação de planilhas.
-* **Comunicação:** Protocolo SMTP para envio de e-mails.
+### 🛠️ Tecnologias Utilizadas
+
+Este projeto foi construído utilizando as melhores práticas de desenvolvimento Python, focando em automação, análise inteligente e segurança de dados:
+
+* **Linguagem:** `Python 3.10+` — Base sólida para toda a lógica do bot.
+* **Inteligência Artificial:** `OpenAI API (Luna AI)` — Utilizada para realizar a análise crítica dos dados e decidir o melhor custo-benefício.
+* **Web Scraping:** `BeautifulSoup4` & `Requests` — Ferramentas responsáveis por minerar e extrair preços em tempo real dos e-commerces.
+* **Manipulação de Dados:** `Pandas` — Biblioteca poderosa para organizar, filtrar e salvar as ofertas em planilhas Excel/CSV.
+* **Automação de E-mail:** `smtplib` & `email.message` — Protocolos nativos para o disparo automático de relatórios diretamente para o usuário.
+* **Segurança:** `python-dotenv` — Gerenciamento de variáveis de ambiente para garantir que chaves de API e senhas nunca fiquem expostas no código.
+
+---
 
 ---
 
