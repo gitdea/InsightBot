@@ -62,7 +62,6 @@ Crie um arquivo .env com suas credenciais de IA e e-mail.
 
 Execute o Bot:
 
-Bash
 python main.py
 
 ---
