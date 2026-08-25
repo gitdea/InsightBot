@@ -31,43 +31,46 @@ Este projeto foi construído utilizando as melhores práticas de desenvolvimento
 
 1. **Clone o repositório:**
    
-   git clone [https://github.com/gitdea/InsightBot.git](https://github.com/gitdea/InsightBot.git)
+git clone [https://github.com/gitdea/InsightBot.git](https://github.com/gitdea/InsightBot.git)
    
 ---
 
-   Entre na pasta:
+ ## Entre na pasta:
 
 cd InsightBot
 
 ---
 
-Crie e ative seu ambiente virtual:
+## Crie e ative seu ambiente virtual:
 
 python -m venv venv
+
 # No Windows:
+
 .\venv\Scripts\activate
 
 ---
 
-Instale as dependências:
+## Instale as dependências:
 
 pip install -r requirements.txt
 
 ---
 
-Configure suas chaves:
+## Configure suas chaves:
 Crie um arquivo .env com suas credenciais de IA e e-mail.
 
 ---
 
-Execute o Bot:
+## Execute o Bot:
 
 python main.py
 
 ---
 
-👤 Autora
-Desenvolvido por Andrea Cruz (gitdea).
+## 👤 Autora
+Desenvolvido por Andrea Cruz (gitdea)
+
 Especialista em automações e apaixonada por tecnologia Back-End.
 
 ---
